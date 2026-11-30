@@ -1,0 +1,58 @@
+{
+  "base_url": "https://belalmomani.github.io/GitHubPages/",
+  "updated": "2026-11-28",
+  "google_site_verification": "",
+  "company": {
+    "name_en": "Bilal Almomani",
+    "name_ar": "بلال المومني",
+    "tagline_en": "Focused Android apps",
+    "tagline_ar": "تطبيقات أندرويد مركّزة",
+    "email": "bilalalmomani90@gmail.com",
+    "phone_display": "+962 446414047",
+    "phone_tel": "+962446414047",
+    "github": "https://github.com/belalmomani"
+  },
+  "apps": [
+    {
+      "id": "splivo",
+      "name": "Splivo",
+      "icon": "source/splivo-icon-512.png",
+      "feature": "source/splivo-feature-1024x500.png",
+      "tagline_en": "Split videos at the exact frame",
+      "tagline_ar": "قسّم الفيديو عند الإطار الدقيق",
+      "short_en": "Splivo splits a video into separate parts at the exact frame you choose, then exports each part as its own file.",
+      "short_ar": "يقسّم Splivo الفيديو إلى أجزاء مستقلة عند الإطار الدقيق الذي تختاره، ثم يصدّر كل جزء كملف مستقل.",
+      "meta_en": "Split videos at the exact frame and export each part as its own file. Android app.",
+      "meta_ar": "قسّم الفيديو عند الإطار الدقيق وصدّر كل جزء كملف مستقل. تطبيق أندرويد.",
+      "status": "soon",
+      "play_url": "",
+      "ads": false,
+      "version": "0.8.0",
+      "android_min": "7.0",
+      "category": "MultimediaApplication",
+      "features": [
+        ["🎞️", "Frame-by-frame control", "تحكم إطاراً بإطار", "Step through your video one frame at a time and place the cut exactly where you want it.", "تنقّل في الفيديو إطاراً بإطار وضع نقطة القطع بدقة حيث تريد."],
+        ["✂️", "Split audio and video", "تقسيم الصوت والصورة", "Split both together, video only, or audio only. You always see what will be affected before you split.", "قسّمهما معاً، أو الفيديو فقط، أو الصوت فقط. ترى دائماً ما سيتأثر قبل التقسيم."],
+        ["📍", "Multi-split with review", "تقسيم متعدد مع مراجعة", "Add several split points, review them, and apply them as one action you can undo.", "أضف عدة نقاط تقسيم وراجعها وطبّقها كعملية واحدة قابلة للتراجع."],
+        ["⏱️", "Automatic split points", "نقاط تقسيم تلقائية", "Create split points every N seconds, or divide a clip into equal parts, then review before applying.", "أنشئ نقاط تقسيم كل عدد من الثواني أو قسّم المقطع إلى أجزاء متساوية، وراجعها قبل التطبيق."],
+        ["🔒", "Track lock", "قفل المسارات", "Lock the video or audio track to protect it from changes.", "اقفل مسار الفيديو أو الصوت لحمايته من التغيير."],
+        ["🔗", "Rejoin and re-link", "إعادة الوصل والربط", "Rejoin neighbouring parts and re-link audio with video when their boundaries match.", "أعد وصل الأجزاء المتجاورة وأعد ربط الصوت بالفيديو عندما تتطابق حدودهما."],
+        ["🎯", "Jump to a time or frame", "انتقال إلى وقت أو إطار", "Type an exact time such as 01:23.500, or a frame number, and go straight there.", "اكتب وقتاً دقيقاً مثل 01:23.500 أو رقم إطار وانتقل إليه مباشرة."],
+        ["📦", "Export each part", "تصدير كل جزء", "Save every part as its own MP4 file, with an Accurate mode or a Fast mode.", "احفظ كل جزء كملف MP4 مستقل، بوضع دقيق أو بوضع سريع."]
+      ],
+      "steps": [
+        ["Open a video", "افتح فيديو", "Pick a video from your device. It stays on your device.", "اختر فيديو من جهازك. يبقى على جهازك."],
+        ["Choose the frame", "اختر الإطار", "Move the playhead to the exact frame and choose what to split.", "حرّك المؤشر إلى الإطار الدقيق واختر ما تريد تقسيمه."],
+        ["Split and export", "قسّم وصدّر", "Split, review the parts, and export each one as a separate file.", "قسّم وراجع الأجزاء وصدّر كل جزء كملف منفصل."]
+      ],
+      "faq": [
+        ["Does Splivo upload my videos?", "هل يرفع Splivo فيديوهاتي؟", "No. Videos are processed only on your device and are never uploaded by Splivo.", "لا. تُعالَج الفيديوهات على جهازك فقط ولا يرفعها Splivo أبداً."],
+        ["Does it need internet access?", "هل يحتاج إلى الإنترنت؟", "The version without ads does not need internet access and does not request any permissions.", "النسخة بلا إعلانات لا تحتاج إلى الإنترنت ولا تطلب أي أذونات."],
+        ["Which Android versions are supported?", "ما إصدارات أندرويد المدعومة؟", "Android 7.0 and later.", "أندرويد 7.0 فما فوق."],
+        ["What is the difference between Accurate and Fast export?", "ما الفرق بين التصدير الدقيق والسريع؟", "Accurate re-encodes so each part starts and ends at the frames you chose. Fast copies without re-encoding and may start at the nearest earlier keyframe, so a part can include a few extra frames.", "الدقيق يعيد الترميز ليبدأ كل جزء وينتهي عند الإطارين اللذين اخترتهما. السريع ينسخ دون إعادة ترميز وقد يبدأ عند أقرب إطار مفتاحي سابق، فقد يحوي الجزء بضعة إطارات زائدة."],
+        ["Is Splivo a full video editor?", "هل Splivo محرر فيديو كامل؟", "No. Splivo focuses on splitting videos. It does not add effects, titles or transitions.", "لا. يركّز Splivo على تقسيم الفيديو، ولا يضيف مؤثرات أو عناوين أو انتقالات."],
+        ["How do I delete the app and its data?", "كيف أحذف التطبيق وبياناته؟", "See the “Delete app and data” page for step-by-step instructions.", "راجع صفحة «حذف التطبيق والبيانات» للخطوات."]
+      ]
+    }
+  ]
+}
