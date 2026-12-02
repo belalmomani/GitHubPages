@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأدوات — دليل مستخدم Terminal AR</title>
+<meta name="description" content="الأدوات حزم جاهزة بإجراءات؛ كيف تشغّلها وتفحصها وتثبّت غيرها وتزيلها.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/tools.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="الأدوات — دليل مستخدم Terminal AR"><meta property="og:description" content="الأدوات حزم جاهزة بإجراءات؛ كيف تشغّلها وتفحصها وتثبّت غيرها وتزيلها.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/tools.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "الأدوات", "description": "الأدوات حزم جاهزة بإجراءات؛ كيف تشغّلها وتفحصها وتثبّت غيرها وتزيلها.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/tools.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html" aria-current=page>4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>الأدوات</h1>
+<p class="lead">الأدوات حزم جاهزة بإجراءات؛ كيف تشغّلها وتفحصها وتثبّت غيرها وتزيلها.</p>
+
+<h2 id="s1">ما الفرق بين «أمر» و«أداة»؟</h2>
+<p><b>الأمر</b> سطر واحد. <b>الأداة</b> علبة فيها عدة إجراءات مرتبطة بموضوع واحد، مثل «تشخيص الشبكة» فيها: عناوين، ping، DNS، تتبع، منافذ.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>تخيّل الأداة كتطبيق صغير داخل التطبيق. لها اسم ومعرّف (مثل <code>net</code>) وإصدار ومطوّر، وتعلن مسبقاً ما تحتاجه من صلاحيات. هذا يساعدك أن تعرف ماذا ستفعل قبل أن تشغّلها.</p></div></details>
+<h2 id="s2">طريقتان لتشغيل أداة</h2>
+<h3>الطريقة الأولى: بطاقة الأداة</h3>
+<ol class="steps"><li><div>افتح <kbd>☰</kbd> ثم تبويب <kbd>الأدوات</kbd>.</div></li><li><div>ستجد بطاقة لكل أداة فيها اسمها ووصفها وزر <kbd>تشغيل</kbd>.</div></li><li><div>اضغط <kbd>تشغيل</kbd> واختر الإجراء.</div></li><li><div>إن كانت الأداة غير موثوقة أو فيها تحذير ستظهر نافذة تأكيد تعرض الأوامر التي ستعمل.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>الأدوات المدمجة (مثل net وsys) لا تسأل لأنها موثوقة. إن ظهرت النافذة فاقرأها، وإن اطمأننت اضغط موافق.</div></details></div></li><li><div>تظهر النتيجة في الطرفية. وإن كانت للأداة إجراء واحد فقط فيعمل مباشرة دون سؤالك عن الاختيار.</div></li></ol>
+<h3>الطريقة الثانية: حقل Run</h3>
+<ol class="steps"><li><div>اضغط على الحقل الذي يقول «Run net — اكتب Run ثم معرّف الأداة».</div></li><li><div>اكتب <code>Run</code> ثم مسافة ثم معرّف الأداة، مثل <code>Run net</code>.</div></li><li><div>اضغط <kbd>Enter</kbd> أو <kbd>تشغيل</kbd>.</div></li><li><div>إن لم تعرف المعرّف فاكتب <code>Run</code> وستظهر قائمة اقتراحات بالأدوات المفعّلة.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>المعرّف يظهر في بطاقة الأداة بعد كلمة Run.</div></details></div></li></ol>
+<aside class="note ex"><b>🧪 مثال</b><div><code>Run net</code> يفتح اختيار إجراءات الشبكة. وإن كتبت <code>Run net ping</code> يذهب مباشرة لإجراء ping.</div></aside>
+<h2 id="s3">الأدوات المدمجة (موجودة من البداية)</h2>
+<table><tr><th>المعرّف</th><th>الاسم</th><th>إجراءاتها</th></tr>
+<tr><td><code>sys</code></td><td>معلومات النظام (ويندوز)</td><td>إصدار ويندوز · الجهاز والمستخدم · أكثر العمليات استهلاكاً للمعالج · مساحة الأقراص</td></tr>
+<tr><td><code>unixsys</code></td><td>معلومات النظام (لينكس/ماك/أندرويد)</td><td>معلومات النظام · الجهاز والمستخدم · مدة التشغيل والحمل · مساحة الأقراص · قائمة العمليات</td></tr>
+<tr><td><code>net</code></td><td>تشخيص الشبكة</td><td>عناوين الشبكة · اختبار الاتصال بالإنترنت · فحص DNS · تتبع المسار · اتصالات الشبكة والمنافذ</td></tr>
+<tr><td><code>docker</code></td><td>Docker</td><td>إصدار Docker · الحاويات العاملة · كل الحاويات · الصور (يلزم تثبيت Docker)</td></tr>
+<tr><td><code>db</code></td><td>قواعد البيانات</td><td>فحص عملاء SQLite وMySQL وPostgreSQL المثبتين</td></tr></table>
+<h2 id="s4">أمثلة جاهزة</h2>
+<aside class="note ex"><b>🧪 مثال</b><div><b>الإنترنت بطيء أو لا يعمل؟</b><br>1) <code>Run net</code> ← اختر «اختبار الاتصال بالإنترنت». إن نجح فالإنترنت يصل.<br>2) إن فشل جرّب «فحص DNS». إن فشل فالمشكلة غالباً في خدمة الأسماء لا في الاتصال نفسه.<br>3) «عناوين الشبكة» تريك هل حصل جهازك على عنوان من الراوتر.</div></aside>
+<aside class="note ex"><b>🧪 مثال</b><div><b>الجهاز بطيء؟</b> <code>Run sys</code> ← «أكثر العمليات استهلاكاً للمعالج» تريك أي برنامج يأكل الأداء.</div></aside>
+<aside class="note ex"><b>🧪 مثال</b><div><b>القرص ممتلئ؟</b> «مساحة الأقراص» تعرض المستخدم والمتاح لكل قرص.</div></aside>
+<h2 id="s5">أزرار بطاقة الأداة</h2>
+<table><tr><th>الزر</th><th>معناه</th></tr>
+<tr><td><kbd>تشغيل</kbd></td><td>يشغّل الأداة (يكون معطّلاً إن كانت الأداة موقوفة).</td></tr>
+<tr><td><kbd>تفاصيل</kbd></td><td>يعرض المطوّر والإصدار والصلاحيات وحالة التوقيع وما سيعمل.</td></tr>
+<tr><td><kbd>تعديل</kbd></td><td>(للأدوات غير المدمجة) يفتحها في الاستوديو لتعدّلها.</td></tr>
+<tr><td><kbd>فحص</kbd></td><td>يعيد الفحص الأمني للأداة.</td></tr>
+<tr><td><kbd>إزالة</kbd></td><td>يحذف الأداة من جهازك.</td></tr></table>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>شارة «من المتجر • معتمدة» تعني أن مراجِع المتجر فحص الأداة ووقّعها. شارة «محلية (للتجربة)» تعني أداة أتت من مكان آخر (ملفك أو الاستوديو) ولم يراجعها أحد؛ تعامل معها بحذر أكبر.</p></div></details>
+<h2 id="s6">تثبيت أداة جديدة</h2>
+<p>الأدوات تأتي في ملف امتداده <code>.tarpkg</code>. هناك أربع طرق:</p>
+<ol class="steps"><li><div><b>تثبيت حزمة .tarpkg:</b> من تبويب الأدوات اضغط <kbd>تثبيت حزمة .tarpkg</kbd> واختر الملف من جهازك.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>يفحص التطبيق الملف أولاً ثم يعرض لك ما تطلبه الأداة من صلاحيات لتوافق أو ترفض.</div></details></div></li><li><div><b>تثبيت من كود:</b> اضغط <kbd>تثبيت من كود</kbd> والصق نص manifest.json الذي أعطاك إياه أحد (أو صنعه لك الذكاء الاصطناعي).<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>هذه الطريقة أسهل على الهاتف لأنك لا تحتاج ملفاً.</div></details></div></li><li><div><b>المتجر:</b> زر <kbd>المتجر</kbd> يعرض أدوات اعتمدها المراجِع.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>غير متوفر في نسخة Google Play لأن المتجر يحمّل ملفات من الإنترنت.</div></details></div></li><li><div><b>الاستوديو:</b> تصنعها بنفسك، انظر <a href='studio.html'>صفحة الاستوديو</a>.</div></li></ol>
+<aside class="note warn"><b>⚠️ انتبه</b><div>لا تثبّت أداة من شخص لا تعرفه دون أن تقرأ ما ستفعله. اقرأ <a href='security.html'>صفحة الأمان</a> أولاً.</div></aside>
+<h2 id="s7">أزرار أخرى في تبويب الأدوات</h2>
+<ul><li><kbd>سير العمل</kbd>: لتجميع عدة خطوات. انظر <a href="workflows.html">سير العمل</a>.</li>
+<li><kbd>سجل التدقيق</kbd>: قائمة بما حدث (تثبيت، إزالة، تشغيل) لتراجع ما جرى.</li>
+<li><kbd>الناشرون الموثوقون</kbd>: المطوّرون الذين وثقت بهم، فتُعتبر أدواتهم الموقّعة موثوقة.</li></ul>
+
+<div class="pn"><a href="commands.html">→ 3 · الأوامر الجاهزة</a><a href="studio.html">5 · الاستوديو ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

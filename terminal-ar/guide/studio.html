@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الاستوديو: اصنع أداتك — دليل مستخدم Terminal AR</title>
+<meta name="description" content="خطوات إنشاء أداة بنفسك من دون خبرة: من فكرة بسيطة حتى أداة تعمل ويمكن إرسالها للمراجعة.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/studio.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="الاستوديو: اصنع أداتك — دليل مستخدم Terminal AR"><meta property="og:description" content="خطوات إنشاء أداة بنفسك من دون خبرة: من فكرة بسيطة حتى أداة تعمل ويمكن إرسالها للمراجعة.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/studio.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "الاستوديو: اصنع أداتك", "description": "خطوات إنشاء أداة بنفسك من دون خبرة: من فكرة بسيطة حتى أداة تعمل ويمكن إرسالها للمراجعة.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/studio.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html" aria-current=page>5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>الاستوديو: اصنع أداتك</h1>
+<p class="lead">خطوات إنشاء أداة بنفسك من دون خبرة: من فكرة بسيطة حتى أداة تعمل ويمكن إرسالها للمراجعة.</p>
+
+<aside class="note honest"><b>ℹ️ بصراحة</b><div>الاستوديو مصمَّم لشاشة الكمبيوتر. يفتح على الهاتف أيضاً (انظر الصورة) لكن الشاشة الصغيرة تجعل الكتابة فيه متعبة، فالأفضل استعماله على الكمبيوتر.</div></aside>
+<figure class="shot"><img src="img/studio.webp" width="360" height="755" loading="lazy" alt="شاشة الاستوديو على الهاتف"><figcaption>الاستوديو: شريط الأزرار في الأعلى، وشجرة الملفات والمحرر في الوسط، وسجل الاستوديو في الأسفل</figcaption></figure>
+<h2 id="s1">ما الذي ستصنعه؟</h2>
+<p>أداة = مجلد صغير فيه ملف اسمه <code>manifest.json</code> يقول: ما اسم الأداة؟ ما إجراءاتها؟ ما الأمر الذي يعمل عند كل إجراء؟ لا تحتاج برمجة حقيقية، فقط تملأ حقولاً.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>ملف JSON هو ببساطة نص منظّم بأقواس وفواصل. أخطاء الفاصلة والأقواس شائعة جداً، لذلك الاستوديو يعرض الخطأ برقم السطر ويقترح الحل، ولديه زر إصلاح تلقائي.</p></div></details>
+<h2 id="s2">الطريقة السهلة: الإنشاء الموجَّه</h2>
+<ol class="steps"><li><div>اضغط <kbd>الاستوديو</kbd> في الأعلى.</div></li><li><div>اضغط <kbd>إنشاء موجّه</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>هذه أسهل طريقة؛ تجيب عن أسئلة فيبني لك الأداة.</div></details></div></li><li><div>اكتب <b>اسم الأداة</b>، مثلاً «فحص جهازي».</div></li><li><div>اكتب في خانة «ماذا تريد أن تفعل؟» جملة بسيطة، مثل «أريد معرفة مساحة القرص».<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>التطبيق يقترح «وصفة» جاهزة تناسب جملتك، ويعرض معاينة لما ستفعله الأداة قبل الإنشاء.</div></details></div></li><li><div>اختر الوصفة المناسبة وأكمل الحقول الظاهرة.</div></li><li><div>وافق فيُنشأ مشروع جديد وتظهر ملفاته في شجرة الملفات.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>ستجد فيه <code>manifest.json</code>.</div></details></div></li><li><div>اضغط <kbd>تحقق</kbd>: يفحص الملف وقواعد التثبيت والأمان ويعرض أي مشكلة مع حلّها.</div></li></ol>
+<h2 id="s3">تعديل الأداة بالنموذج (بلا كتابة JSON)</h2>
+<ol class="steps"><li><div>اضغط <kbd>نموذج الأداة</kbd>.</div></li><li><div>املأ: الاسم، المعرّف (أحرف إنجليزية صغيرة وأرقام وشرطة)، الوصف.</div></li><li><div>أضف <b>إجراءً</b>: عنوانه (يظهر للمستخدم) والأمر الذي ينفّذه.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>مثال: العنوان «مساحة القرص» والأمر <code>df -h</code>.</div></details></div></li><li><div>اضغط <kbd>حفظ</kbd> (أو <kbd>Ctrl</kbd>+<kbd>S</kbd>).</div></li></ol>
+<h2 id="s4">الصلاحيات: أعلن ما تحتاجه فقط</h2>
+<p>اضغط <kbd>صلاحيات</kbd> واختر ما تفعله أوامرك فعلاً (مثل «الشبكة» أو «قراءة الملفات»). إن كتبت أمراً يحتاج صلاحية لم تعلنها يعتبره الفحص <b>خطأ</b> ويمنع التثبيت.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>الصلاحيات تحمي المستخدم: عندما يثبّت أحد أداتك يرى بوضوح ما ستفعله، فيثق بك أكثر. كلما طلبت أقل كان أفضل. لا تعلن «كل شيء» إن كنت تحتاج واحدة.</p></div></details>
+<h2 id="s5">اختبار وتجربة</h2>
+<ol class="steps"><li><div>اضغط <kbd>اختبار</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>يتحقق ويبني ويثبّت نسخة <b>مؤقتة</b> ثم يحذفها. <b>لا ينفّذ أوامر أداتك</b>، فهو اختبار آمن للشكل والصلاحيات فقط.</div></details></div></li><li><div>اضغط <kbd>بناء .tarpkg</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>ينتج ملفاً جاهزاً للمشاركة ويعرض بصمته (SHA-256).</div></details></div></li><li><div>اضغط <kbd>تثبيت وتجربة</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>يثبّت الأداة فعلاً على جهازك (مع مراجعة الصلاحيات) ثم تشغّلها من الطرفية الرئيسية لتراها تعمل.</div></details></div></li><li><div>إن حدثت أخطاء افتح <kbd>سجل التنفيذ</kbd> لتقرأ ما جرى.</div></li></ol>
+<h2 id="s6">مشاركة أداتك</h2>
+<ol class="steps"><li><div>اضغط <kbd>إرسال للمراجعة</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>يبني الحزمة ويفتح لك صفحة طلب مراجعة جاهزة في مستودع المتجر على GitHub.</div></details></div></li><li><div>اضغط «Submit» هناك (يلزمك حساب GitHub مجاني).</div></li><li><div>ينتظر طلبك مراجعاً بشرياً؛ إن اعتُمدت أداتك ظهرت في المتجر موقّعة.</div></li></ol>
+<h2 id="s7">أزرار الاستوديو الأخرى</h2>
+<table><tr><th>الزر</th><th>معناه</th></tr>
+<tr><td><kbd>مشروع جديد (يدوي)</kbd></td><td>مشروع فارغ من قالب.</td></tr>
+<tr><td><kbd>استيراد zip/.tarpkg</kbd></td><td>يفتح أداة جاهزة لتعدّلها.</td></tr>
+<tr><td><kbd>＋ ملف</kbd> <kbd>＋ مجلد</kbd> <kbd>تسمية</kbd> <kbd>حذف</kbd></td><td>إدارة ملفات المشروع.</td></tr>
+<tr><td><kbd>ترتيب الملف</kbd></td><td>يرتّب JSON ويزيل الفواصل الزائدة.</td></tr>
+<tr><td><kbd>اعتماديات</kbd></td><td>ما تحتاجه الأداة من برامج على الجهاز.</td></tr>
+<tr><td><kbd>التصنيف</kbd></td><td>قسم الأداة في المتجر.</td></tr>
+<tr><td><kbd>SDK</kbd></td><td>وثيقة تشرح كل حقول manifest.</td></tr>
+<tr><td><kbd>طلب للذكاء الاصطناعي</kbd></td><td>يجهّز لك نصاً تلصقه في مساعد ذكي ليكتب الأداة عنك.</td></tr>
+<tr><td><kbd>تقرير الفحص</kbd></td><td>تقرير مفصّل بنتيجة الفحص الأمني.</td></tr></table>
+<aside class="note honest"><b>ℹ️ بصراحة</b><div>ليس في الاستوديو طرفية مدمجة ولا مصحّح أخطاء (debugger). بعد «تثبيت وتجربة» تستعمل الطرفية الرئيسية. توقيع الحزم يتم حالياً بأداة خارجية وليس من الواجهة.</div></aside>
+
+<div class="pn"><a href="tools.html">→ 4 · الأدوات</a><a href="workflows.html">6 · سير العمل ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

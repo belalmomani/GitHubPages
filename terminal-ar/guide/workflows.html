@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سير العمل (Workflow) — دليل مستخدم Terminal AR</title>
+<meta name="description" content="اجمع عدة أوامر وأدوات في «تدفق» واحد تشغّله بضغطة، مع شروط ومتغيرات وتوازٍ.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/workflows.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="سير العمل (Workflow) — دليل مستخدم Terminal AR"><meta property="og:description" content="اجمع عدة أوامر وأدوات في «تدفق» واحد تشغّله بضغطة، مع شروط ومتغيرات وتوازٍ.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/workflows.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "سير العمل (Workflow)", "description": "اجمع عدة أوامر وأدوات في «تدفق» واحد تشغّله بضغطة، مع شروط ومتغيرات وتوازٍ.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/workflows.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html" aria-current=page>6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>سير العمل (Workflow)</h1>
+<p class="lead">اجمع عدة أوامر وأدوات في «تدفق» واحد تشغّله بضغطة، مع شروط ومتغيرات وتوازٍ.</p>
+
+<h2 id="s1">الفكرة بمثال</h2>
+<p>تخيّل أنك كل صباح تفعل ثلاثة أشياء: تفحص الإنترنت، ثم تعرض مساحة القرص، ثم تعرض اسم جهازك. بدل تكرارها، تصنع <b>تدفقاً</b> فيه ثلاث خطوات، وتضغط «تشغيل» مرة واحدة.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>التدفق (Workflow) يشبه وصفة طبخ: خطوة 1، ثم 2، ثم 3. كل خطوة إما <b>أمر</b> تكتبه، وإما <b>أداة</b> مثبتة. وتقول للبرنامج: إن فشلت خطوة فتوقف، أو أكمل.</p></div></details>
+<h2 id="s2">فتح شاشة سير العمل</h2>
+<ol class="steps"><li><div>افتح <kbd>☰</kbd> ← <kbd>الأدوات</kbd>.</div></li><li><div>اضغط <kbd>سير العمل</kbd>.</div></li><li><div>ستظهر قائمة تدفقاتك. إن كانت فارغة اضغط <kbd>تدفق جديد</kbd> فيبدأ من مثال جاهز تعدّله.</div></li></ol>
+<h2 id="s3">بناء تدفق بالمنشئ المرئي</h2>
+<ol class="steps"><li><div>اكتب اسماً للتدفق، مثل «فحص الصباح».</div></li><li><div>اضغط <kbd>＋ إضافة خطوة</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>تظهر بطاقة خطوة جديدة.</div></details></div></li><li><div>في الخطوة اكتب <b>الأمر</b> مثل <code>hostname</code>، أو اختر <b>أداة وإجراءً</b> بدل الأمر.</div></li><li><div>كرّر لإضافة خطوات أخرى، وغيّر ترتيبها بالزرين <kbd>▲</kbd> <kbd>▼</kbd>، واحذف بزر <kbd>حذف</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>الخطوات تعمل من الأعلى إلى الأسفل.</div></details></div></li><li><div>اضغط <kbd>حفظ</kbd>.</div></li></ol>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>المنشئ المرئي يكتب لك JSON تلقائياً في المربع تحته ويتزامن معه. فإن كنت تعرف JSON فعدّله مباشرة. وإن أخطأت في JSON يعرض المنشئ رسالة «أصلح نص JSON أولاً» ويعرض الأخطاء، ويعرض زر «تطبيق الإصلاح التلقائي».</p></div></details>
+<h2 id="s4">التشغيل والإيقاف</h2>
+<ol class="steps"><li><div>اختر التدفق واضغط <kbd>تشغيل</kbd>.</div></li><li><div>ستظهر لك <b>كل الأوامر</b> قبل التشغيل ويُطلب تأكيدك.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>هذه حماية: لن يعمل شيء لم تره.</div></details></div></li><li><div>تابع الخطوات: كل خطوة تعرض حالتها ومخرجاتها عند انتهائها (• وليس سطراً بسطر).</div></li><li><div>للإلغاء اضغط <kbd>إيقاف</kbd>: يقتل العملية الجارية ويتخطى الباقي.</div></li><li><div>اضغط <kbd>السجل</kbd> لتشاهد آخر التشغيلات ومخرجات كل خطوة.</div></li></ol>
+<h2 id="s5">الخيارات المتقدمة (اختيارية)</h2>
+<table><tr><th>الخيار</th><th>معناه</th></tr>
+<tr><td><code>onError</code></td><td><code>stop</code> يوقف التدفق عند الفشل (الافتراضي). <code>continue</code> يكمل.</td></tr>
+<tr><td><code>retries</code></td><td>عدد إعادة المحاولة (حتى 3).</td></tr>
+<tr><td><code>timeoutSec</code></td><td>أقصى مدة للخطوة بالثواني.</td></tr>
+<tr><td><code>when</code></td><td>شرط: نفّذ هذه الخطوة فقط إن حدث كذا في خطوة سابقة.</td></tr>
+<tr><td><code>parallel</code></td><td>تشغيل عدة خطوات معاً بدل الانتظار.</td></tr>
+<tr><td><code>variables</code></td><td>قيم نصية ثابتة تصل لأوامرك.</td></tr></table>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p><b>الشرط when:</b> يقارن نتيجة خطوة سابقة: رمز الخروج <code>exitCode</code> (0 تعني نجحت)، أو نص في المخرجات <code>stdoutContains</code>، أو مطابقة تامة <code>stdoutEquals</code>، أو حالة الخطوة (ok / failed / skipped). <b>مثال:</b> «شغّل خطوة النسخ الاحتياطي فقط إن نجح فحص القرص».</p><p><b>تمرير النتائج:</b> مخرجات خطوة سابقة تصل لخطوة لاحقة كمتغيرات بيئة، مثل <code>TAR_STEP_HOST_STDOUT</code> (على PowerShell تُكتب <code>$env:TAR_STEP_HOST_STDOUT</code>). لا يُستبدل شيء داخل نص الأمر نفسه، وهذا مقصود لمنع الحقن.</p><p><b>التوازي:</b> مفيد لفحصين مستقلين لا يعتمد أحدهما على الآخر. أبناء المجموعة لا يرون نتائج بعضهم.</p></div></details>
+<h2 id="s6">مثال كامل جاهز</h2>
+<pre>{
+  "id": "morning-check",
+  "name": "فحص الصباح",
+  "steps": [
+    { "id": "host", "run": "hostname" },
+    { "id": "net",  "tool": "net", "action": "ping", "onError": "continue" },
+    { "id": "disk", "tool": "sys", "action": "disks" }
+  ]
+}</pre>
+<p>ثلاث خطوات: اسم الجهاز، ثم فحص الإنترنت (وإن فشل يكمل)، ثم مساحة الأقراص. المعرّف يكون بأحرف إنجليزية صغيرة وأرقام وشرطة.</p>
+<aside class="note honest"><b>ℹ️ بصراحة</b><div>ليس هناك بعد: سحب وإفلات حقيقي، ولا عرض سطراً بسطر، ولا تغليف التدفق كحزمة .tarpkg مستقلة. والإيقاف قد لا يوقف عملية فرعية في حالات نادرة.</div></aside>
+
+<div class="pn"><a href="studio.html">→ 5 · الاستوديو</a><a href="security.html">7 · الأمان ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

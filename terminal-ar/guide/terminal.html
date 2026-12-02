@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الطرفية: جلسات وأوامر — دليل مستخدم Terminal AR</title>
+<meta name="description" content="كيف تفتح جلسة وتكتب أمراً وتوقفه وتنسخ النتيجة، وما هو الشريط الخاص بأندرويد.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/terminal.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="الطرفية: جلسات وأوامر — دليل مستخدم Terminal AR"><meta property="og:description" content="كيف تفتح جلسة وتكتب أمراً وتوقفه وتنسخ النتيجة، وما هو الشريط الخاص بأندرويد.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/terminal.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "الطرفية: جلسات وأوامر", "description": "كيف تفتح جلسة وتكتب أمراً وتوقفه وتنسخ النتيجة، وما هو الشريط الخاص بأندرويد.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/terminal.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html" aria-current=page>2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>الطرفية: جلسات وأوامر</h1>
+<p class="lead">كيف تفتح جلسة وتكتب أمراً وتوقفه وتنسخ النتيجة، وما هو الشريط الخاص بأندرويد.</p>
+
+<h2 id="s1">ما هي الجلسة؟</h2>
+<p>الجلسة = نافذة طرفية واحدة. تستطيع فتح عدة جلسات معاً، كل واحدة في تبويب مستقل، كأنك تفتح عدة نوافذ.</p>
+<h2 id="s2">فتح جلسة وكتابة أمر</h2>
+<ol class="steps"><li><div>اضغط زر الجلسة الجديدة (<kbd>+ PowerShell</kbd> أو <kbd>+ CMD</kbd> على ويندوز، و<kbd>+ طرفية جديدة</kbd> على الهاتف).</div></li><li><div>اضغط داخل النافذة السوداء ليظهر المؤشر.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>على الهاتف تظهر لوحة المفاتيح عند الضغط.</div></details></div></li><li><div>اكتب أمراً، مثلاً: <code>hostname</code><details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>هذا الأمر يعرض اسم جهازك. على ويندوز ولينكس وماك يعمل بالاسم نفسه.</div></details></div></li><li><div>اضغط <kbd>Enter</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>هذا يعني «نفّذ الآن». لن يعمل الأمر قبل أن تضغط Enter.</div></details></div></li><li><div>اقرأ النتيجة تحت الأمر. إن انتهى الأمر ظهر المؤشر من جديد وصار جاهزاً للأمر التالي.</div></li></ol>
+<aside class="note ex"><b>🧪 مثال</b><div>جرّب هذه الأوامر البسيطة والآمنة:<pre>hostname
+whoami
+dir        (ويندوز)
+ls         (لينكس / ماك / أندرويد)</pre></div></aside>
+<h2 id="s3">إيقاف أمر عالق</h2>
+<ol class="steps"><li><div>إن بقي أمر يعمل ولا ينتهي (مثل <code>ping -t</code>) اضغط <kbd>إيقاف العملية</kbd> في الأعلى.</div></li><li><div>أو اضغط <kbd>Ctrl</kbd>+<kbd>C</kbd> على الكمبيوتر.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>على الهاتف استعمل شريط المفاتيح الإضافي (تحت).</div></details></div></li></ol>
+<h2 id="s4">شريط المفاتيح على أندرويد</h2>
+<p>انظر أسفل الصورة في <a href="start.html">صفحة البداية</a> لتعرف مكان الشريط. لوحة مفاتيح الهاتف لا فيها <kbd>Ctrl</kbd> ولا <kbd>Tab</kbd> ولا الأسهم، لذلك يعرض التطبيق شريطاً فوق اللوحة فيه:</p>
+<table><tr><th>الزر</th><th>فائدته</th></tr>
+<tr><td><kbd>Esc</kbd></td><td>خروج من برنامج داخل الطرفية.</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>إكمال اسم الملف تلقائياً.</td></tr>
+<tr><td><kbd>Ctrl</kbd></td><td>اضغطه ثم حرفاً: مثل Ctrl ثم C لإيقاف الأمر. (زر ثم حرف، وليس معاً.)</td></tr>
+<tr><td><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd></td><td>الأسهم: ↑ يعيد الأمر السابق.</td></tr>
+<tr><td><kbd>|</kbd> <kbd>/</kbd> <kbd>-</kbd> <kbd>~</kbd></td><td>رموز مهمة صعبة الكتابة على لوحة الهاتف.</td></tr>
+<tr><td><kbd>Ctrl+C</kbd></td><td>اختصار مباشر لإيقاف الأمر.</td></tr></table>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>الرمز <code>|</code> يربط أمرين: ناتج الأول يدخل الثاني. مثال: <code>ls | wc -l</code> يعدّ الملفات. والرمز <code>~</code> يعني مجلدك الشخصي على لينكس وماك.</p></div></details>
+<h2 id="s5">«عرض نصي»: لقراءة العربي الصحيح</h2>
+<p>أحياناً تظهر الحروف العربية في الطرفية مفككة أو معكوسة. هذا ليس خطأ منك؛ الطرفيات لا تتقن العربية. لذلك يوجد زر <kbd>عرض نصي</kbd> يعرض المخرجات كنص عربي سليم تستطيع قراءته ونسخه.</p>
+<ol class="steps"><li><div>شغّل أمراً ظهر ناتجه مفككاً.</div></li><li><div>اضغط <kbd>عرض نصي</kbd>.</div></li><li><div>اقرأ النتيجة في النافذة، وانسخ منها ما تريد.</div></li></ol>
+<h2 id="s6">النسخ واللصق</h2>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p><b>كمبيوتر:</b> حدّد النص بالماوس ثم <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> للنسخ و<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> للصق (قد يعمل أيضاً Ctrl+C/Ctrl+V حسب الإعدادات). <b>هاتف:</b> اضغط مطولاً على النص ثم اختر نسخ أو لصق. إن لم تنجح الطرق فاستعمل «عرض نصي» وانسخ منه.</p></div></details>
+<p>اضغط الزر أعلاه لتعرف التفاصيل. الأهم: لا تلصق في الطرفية أمراً من مصدر لا تثق به قبل أن تقرأه.</p>
+<aside class="note warn"><b>⚠️ انتبه</b><div>الطرفية تنفّذ ما تكتبه بصلاحياتك أنت. أمر مثل حذف مجلد لا يسأل «هل أنت متأكد؟» دائماً. اقرأ الأمر قبل Enter.</div></aside>
+
+<div class="pn"><a href="start.html">→ 1 · البداية</a><a href="commands.html">3 · الأوامر الجاهزة ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

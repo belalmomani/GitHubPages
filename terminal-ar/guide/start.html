@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>البداية: التثبيت والشاشة — دليل مستخدم Terminal AR</title>
+<meta name="description" content="كيف تثبّت Terminal AR على جهازك وتتعرّف على أجزاء الشاشة.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/start.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="البداية: التثبيت والشاشة — دليل مستخدم Terminal AR"><meta property="og:description" content="كيف تثبّت Terminal AR على جهازك وتتعرّف على أجزاء الشاشة.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/start.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "البداية: التثبيت والشاشة", "description": "كيف تثبّت Terminal AR على جهازك وتتعرّف على أجزاء الشاشة.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/start.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html" aria-current=page>1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>البداية: التثبيت والشاشة</h1>
+<p class="lead">كيف تثبّت Terminal AR على جهازك وتتعرّف على أجزاء الشاشة.</p>
+
+<h2 id="s1">أولاً: على أي جهاز يعمل؟</h2>
+<p>يعمل على <b>ويندوز</b> و<b>لينكس</b> و<b>ماك</b> و<b>أندرويد</b>. الواجهة عربية بالكامل.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>نسخة أندرويد تُنزَّل من متجر Google Play عند اعتمادها. نسخ الكمبيوتر تُبنى من الموقع الرسمي للمشروع. إن لم تجد رابط التنزيل بعد فهذا يعني أن النسخة لم تُنشر لهذا النظام، راسلنا على البريد في أسفل الصفحة.</p></div></details>
+<h2 id="s2">ثانياً: التثبيت</h2>
+<h3>ويندوز</h3>
+<ol class="steps"><li><div>نزّل ملف التثبيت الخاص بويندوز.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>اضغط عليه مرتين فقط بعد انتهاء التنزيل.</div></details></div></li><li><div>اضغط مرتين على الملف.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>قد يعرض ويندوز نافذة زرقاء «Windows protected your PC». هذا يحدث للبرامج الجديدة غير المشهورة. اضغط «More info» ثم «Run anyway» إن كنت واثقاً أنك نزّلته من مصدرنا.</div></details></div></li><li><div>اتبع المعالج: التالي ← التالي ← تثبيت.</div></li><li><div>افتح «Terminal AR» من قائمة ابدأ.</div></li></ol>
+<h3>لينكس وماك</h3>
+<ol class="steps"><li><div>نزّل الملف المناسب لنظامك (<code>.deb</code> أو <code>.AppImage</code> للينكس، <code>.dmg</code> للماك).</div></li><li><div>لينكس: ثبّت الحزمة بالضغط عليها، أو اجعل <code>.AppImage</code> قابلاً للتشغيل ثم افتحه.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>الطريقة النصية: <pre>chmod +x TerminalAR.AppImage
+./TerminalAR.AppImage</pre></div></details></div></li><li><div>ماك: افتح <code>.dmg</code> واسحب البرنامج إلى «Applications».<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>عند أول تشغيل قد يمنعه ماك لأنه غير موقَّع من Apple. افتح «Settings ← Privacy &amp; Security» واضغط «Open Anyway».</div></details></div></li></ol>
+<h3>أندرويد</h3>
+<ol class="steps"><li><div>افتح متجر Google Play وابحث عن <b>Terminal AR</b>.</div></li><li><div>اضغط «تثبيت» وانتظر.</div></li><li><div>افتح التطبيق من قائمة التطبيقات.</div></li></ol>
+<aside class="note warn"><b>⚠️ انتبه</b><div>على أندرويد تظهر إعلانات (بحد أقصى 3 كل 24 ساعة، ولا تظهر أبداً أثناء عملك في الطرفية). هذا ثمن مجانية التطبيق.</div></aside>
+<h2 id="s3">ثالثاً: أول تشغيل</h2>
+<p>لا يطلب التطبيق <b>حساباً ولا بريداً ولا كلمة مرور</b>. يفتح ويعمل مباشرة، وكل بياناتك تبقى على جهازك.</p>
+<h2 id="s4">رابعاً: تعرّف على الشاشة</h2>
+<p>هذه الشاشة الرئيسية على أندرويد (على الكمبيوتر الترتيب مشابه):</p>
+<figure class="shot"><img src="img/main.webp" width="360" height="755" loading="lazy" alt="الشاشة الرئيسية على أندرويد في الوضع الاحترافي"><figcaption>الشاشة الرئيسية: الأوضاع الثلاثة والأزرار في الأعلى، وحقل Run، ثم الطرفية، وفي الأسفل شريط المفاتيح</figcaption></figure>
+<p>وهذه أجزاؤها بالترتيب من الأعلى:</p>
+<table><tr><th>الجزء</th><th>ماذا يفعل؟</th></tr>
+<tr><td><kbd>☰</kbd></td><td>يفتح/يغلق القائمة الجانبية (الأوامر، الأدوات، السجل…).</td></tr>
+<tr><td><kbd>سهل</kbd> <kbd>ذكي</kbd> <kbd>احترافي</kbd></td><td>ثلاثة أوضاع لشكل البرنامج. شرحها في <a href="commands.html">صفحة الأوامر</a>.</td></tr>
+<tr><td><kbd>الاستوديو</kbd></td><td>مكان صنع أدواتك. انظر <a href="studio.html">الاستوديو</a>.</td></tr>
+<tr><td><kbd>الأدوات</kbd></td><td>شريط سريع فيه الأدوات والأوامر التي ثبّتّها (📌).</td></tr>
+<tr><td><kbd>+ PowerShell</kbd> <kbd>+ CMD</kbd></td><td>على ويندوز: يفتحان طرفية جديدة. على الهاتف يظهر بدلهما زر <kbd>+ طرفية جديدة</kbd>.</td></tr>
+<tr><td><kbd>فتح الكمبيوتر</kbd></td><td>(على الهاتف) لفتح كمبيوترك بمسح QR. انظر <a href="pairing.html">القفل بالهاتف</a>.</td></tr>
+<tr><td><kbd>عرض نصي</kbd></td><td>يعرض مخرجات الطرفية بعربية سليمة.</td></tr>
+<tr><td>حقل <code>Run</code> + <kbd>تشغيل</kbd></td><td>تكتب فيه <code>Run net</code> فتعمل أداة الشبكة. شرحه في <a href="tools.html">الأدوات</a>.</td></tr>
+<tr><td><kbd>إيقاف العملية</kbd></td><td>زر الطوارئ: يوقف أي أمر عالق.</td></tr>
+<tr><td>النافذة السوداء</td><td>الطرفية نفسها: ما تكتبه وما يظهر لك.</td></tr></table>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>لا تقلق إن لم تحفظ هذا الجدول. اضغط على كل زر مرة واحدة وسترى ماذا يفعل؛ لا يوجد زر في الشاشة الرئيسية يخرّب شيئاً بمجرد فتحه. الأوامر الخطرة تسأل تأكيداً قبل أن تعمل.</p></div></details>
+<h2 id="s5">تجربتك الأولى (دقيقتان)</h2>
+<ol class="steps"><li><div>افتح البرنامج واضغط <kbd>+ PowerShell</kbd> (أو الزر المناسب لنظامك).<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>ستظهر نافذة سوداء وفيها مؤشر يومض: هذا هو المكان الذي ينتظر أمرك.</div></details></div></li><li><div>في حقل <code>Run</code> اكتب <code>Run sys</code> واضغط <kbd>تشغيل</kbd>.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><code>sys</code> هي أداة «معلومات النظام». على لينكس/ماك/أندرويد اسمها <code>unixsys</code>، فاكتب <code>Run unixsys</code>.</div></details></div></li><li><div>ستظهر لك نافذة صغيرة فيها إجراءات؛ اختر مثلاً «الجهاز والمستخدم».</div></li><li><div>انظر النتيجة تظهر في الطرفية. مبروك، شغّلت أول أداة!</div></li></ol>
+<aside class="note ex"><b>🧪 مثال</b><div>إن ظهر لك اسم جهازك واسم المستخدم فكل شيء يعمل جيداً.</div></aside>
+
+<div class="pn"><a href="./">→ الرئيسية</a><a href="terminal.html">2 · الطرفية ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

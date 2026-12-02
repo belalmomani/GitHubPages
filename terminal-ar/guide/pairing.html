@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قفل الكمبيوتر بالهاتف (QR) — دليل مستخدم Terminal AR</title>
+<meta name="description" content="اجعل برنامج الكمبيوتر لا يفتح إلا بعد أن يمسح هاتفك رمز QR على الشاشة.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/pairing.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="قفل الكمبيوتر بالهاتف (QR) — دليل مستخدم Terminal AR"><meta property="og:description" content="اجعل برنامج الكمبيوتر لا يفتح إلا بعد أن يمسح هاتفك رمز QR على الشاشة.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/pairing.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "قفل الكمبيوتر بالهاتف (QR)", "description": "اجعل برنامج الكمبيوتر لا يفتح إلا بعد أن يمسح هاتفك رمز QR على الشاشة.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/pairing.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html">7 · الأمان</a><a href="pairing.html" aria-current=page>8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>قفل الكمبيوتر بالهاتف (QR)</h1>
+<p class="lead">اجعل برنامج الكمبيوتر لا يفتح إلا بعد أن يمسح هاتفك رمز QR على الشاشة.</p>
+
+<h2 id="s1">ما هذه الميزة؟</h2>
+<p>عند تفعيلها يفتح برنامج الكمبيوتر على شاشة <b>قفل</b> فيها رمز QR فقط. لا يعمل شيء حتى يمسح تطبيق Terminal AR على هاتفك هذا الرمز. وإن ابتعد الهاتف أو أُغلق، يعود القفل.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>تخيّل مفتاحاً لسيارتك: السيارة (الكمبيوتر) لا تعمل إلا والمفتاح (هاتفك) قريب. هنا «القرب» يعني أن الجهازين على الشبكة نفسها وتبادل «نبضة» مشفّرة كل 5 ثوانٍ. إن غابت النبضات 20 ثانية يعود القفل.</p></div></details>
+<aside class="note honest"><b>ℹ️ بصراحة</b><div>هذا قفل «ظاهري»: يمنع الفضولي العادي، لكنه ليس حماية مطلقة، فالكود مفتوح. وهو معطّل افتراضياً ويفعّله المشرف. الكاميرا لقراءة QR على أندرويد لم تُجرَّب على أجهزة حقيقية بعد.</div></aside>
+<h2 id="s2">المتطلبات</h2>
+<ul><li>الكمبيوتر والهاتف على <b>شبكة واحدة</b> (نفس الواي فاي)، أو على شبكة VPN واحدة مثل Tailscale.</li>
+<li>تطبيق Terminal AR على الهاتف.</li>
+<li>تفعيل القفل في برنامج الكمبيوتر (من المشرف).</li></ul>
+<h2 id="s3">فتح الكمبيوتر بالهاتف: خطوة بخطوة</h2>
+<ol class="steps"><li><div><b>على الكمبيوتر:</b> افتح البرنامج.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>تظهر شاشة «الكمبيوتر مقفل» مع رمز QR، وتحته العنوان والرمز مكتوبين.</div></details></div></li><li><div><b>على الهاتف:</b> افتح Terminal AR واضغط <kbd>فتح الكمبيوتر</kbd>.</div></li><li><div>اضغط <kbd>مسح QR بالكاميرا</kbd> ووجّه الكاميرا نحو الشاشة.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>إن طلب الهاتف إذن الكاميرا فوافق.</div></details></div></li><li><div>ينفتح الكمبيوتر خلال لحظات. يمكنك الآن العمل عليه عادةً.</div></li><li><div>لا تغلق تطبيق الهاتف أو تبتعد عن الشبكة أثناء العمل.<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div>إن انقطع الاتصال عاد القفل وظهر رمز QR جديد.</div></details></div></li></ol>
+<h2 id="s4">الطريقة البديلة بلا كاميرا</h2>
+<ol class="steps"><li><div>على الهاتف اضغط <kbd>اتصال يدوي</kbd> (أو الإدخال اليدوي).</div></li><li><div>اكتب <b>العنوان</b> (أرقام مثل 192.168.1.5) والمنفذ كما هما على شاشة الكمبيوتر.</div></li><li><div>اكتب <b>الرمز</b> المكوّن من 6 أرقام.</div></li><li><div>اضغط اتصال.</div></li></ol>
+<p>أو اضغط <kbd>بحث عن الكمبيوترات القريبة</kbd> لتجد جهازك تلقائياً.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p><b>الرمز السداسي:</b> يصلح مرة واحدة فقط ولمدة دقيقتين، ويحترق بعد 3 محاولات خاطئة. فإن انتهت مدته انتظر ظهور رمز جديد على الشاشة.</p></div></details>
+<h2 id="s5">مشاكل شائعة</h2>
+<table><tr><th>المشكلة</th><th>الحل</th></tr>
+<tr><td>الهاتف لا يرى الكمبيوتر</td><td>تأكد أنهما على نفس الواي فاي، وليس أحدهما على بيانات الجوال. بعض الراوترات تمنع الأجهزة من رؤية بعضها (Client Isolation).</td></tr>
+<tr><td>الكاميرا لا تعمل</td><td>اسمح بإذن الكاميرا من إعدادات الهاتف، أو استعمل الاتصال اليدوي.</td></tr>
+<tr><td>«الرمز غير صالح»</td><td>انتهت مدته أو استُعمل. اطلب الرمز الجديد من شاشة الكمبيوتر.</td></tr>
+<tr><td>القفل يعود فجأة</td><td>انقطعت النبضات 20 ثانية: تأكد من الشبكة ومن أن التطبيق مفتوح على الهاتف.</td></tr></table>
+<p><b>مفتاح الطوارئ:</b> للمشرف فقط، يفتح الكمبيوتر دون هاتف إن ضاع هاتفك. اسأل المشرف.</p>
+
+<div class="pn"><a href="security.html">→ 7 · الأمان</a><a href="help.html">9 · المشاكل والمصطلحات ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>

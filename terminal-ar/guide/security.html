@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأمان والصلاحيات — دليل مستخدم Terminal AR</title>
+<meta name="description" content="كيف يحميك التطبيق من الأدوات الخطرة، وما معنى الصلاحيات والتوقيع، وما حدود هذه الحماية بصدق.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/security.html">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Terminal AR">
+<meta property="og:title" content="الأمان والصلاحيات — دليل مستخدم Terminal AR"><meta property="og:description" content="كيف يحميك التطبيق من الأدوات الخطرة، وما معنى الصلاحيات والتوقيع، وما حدود هذه الحماية بصدق.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/terminal-ar/guide/security.html"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="https://belalmomani.github.io/GitHubPages/terminal-ar/assets/og-image.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "الأمان والصلاحيات", "description": "كيف يحميك التطبيق من الأدوات الخطرة، وما معنى الصلاحيات والتوقيع، وما حدود هذه الحماية بصدق.", "inLanguage": "ar", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/guide/security.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "Terminal AR", "url": "https://belalmomani.github.io/GitHubPages/terminal-ar/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top"><div class="bar"><a class="brand" href="./">📘 دليل Terminal AR</a><a class="home" href="../">← الموقع الرئيسي</a></div>
+<div class="sb"><input id="q" type="search" placeholder="🔍 ابحث في الدليل… (مثال: ping، صلاحيات، QR)" autocomplete="off" aria-label="بحث في الدليل"><div id="sr" role="listbox"></div></div>
+<nav class="toc" aria-label="صفحات الدليل"><div class="wrap"><a href="./">الرئيسية</a><a href="start.html">1 · البداية</a><a href="terminal.html">2 · الطرفية</a><a href="commands.html">3 · الأوامر الجاهزة</a><a href="tools.html">4 · الأدوات</a><a href="studio.html">5 · الاستوديو</a><a href="workflows.html">6 · سير العمل</a><a href="security.html" aria-current=page>7 · الأمان</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف</a><a href="help.html">9 · المشاكل والمصطلحات</a></div></nav></header>
+<main id="main" class="wrap">
+<h1>الأمان والصلاحيات</h1>
+<p class="lead">كيف يحميك التطبيق من الأدوات الخطرة، وما معنى الصلاحيات والتوقيع، وما حدود هذه الحماية بصدق.</p>
+
+<h2 id="s1">لماذا الأمان مهم؟</h2>
+<p>الأداة في النهاية <b>تشغّل أوامر على جهازك</b>. أداة سيئة قد تحذف ملفات أو ترسل بياناتك. لذلك وضعنا عدة طبقات حماية، لكنها ليست سحراً: قراءتك أنت للأمر جزء أساسي من الأمان.</p>
+<h2 id="s2">الطبقة 1: الصلاحيات</h2>
+<p>كل أداة تعلن مسبقاً ما تحتاجه (مثل استعمال الشبكة). أمر يحتاج صلاحية لم تُعلَن لا يعمل.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>الأدوات المدمجة صلاحياتها ثابتة. أما أداة مثبّتة من خارج التطبيق فصلاحياتها <b>لا تعمل</b> حتى تُمنح. إن حاولت تشغيل أداة تحتاج صلاحية غير ممنوحة ستظهر لك رسالة «تحتاج موافقة المشرف».</p></div></details>
+<aside class="note honest"><b>ℹ️ بصراحة</b><div>منح الصلاحيات للأدوات الخارجية يتم حالياً من حساب المشرف فقط، وليس من المستخدم العادي. إن رأيت «تحتاج موافقة المشرف» فهذا طبيعي. نعمل على تسهيل هذا للمستخدم العادي في تحديثات قادمة.</div></aside>
+<h2 id="s3">الطبقة 2: الفحص الساكن</h2>
+<p>عند التثبيت يقرأ التطبيق أوامر الأداة (دون تشغيلها) بحثاً عن أنماط مريبة، كحذف الملفات أو تحميل برامج من الإنترنت. الأنماط الحساسة تظهر لك كتحذيرات قبل الموافقة.</p>
+<details class="more"><summary><span class="s1">عرض المزيد</span><span class="s2">إخفاء</span></summary><div><p>الفحص يطابق «أنماطاً معروفة» ولا يفهم النية. لذلك قد يفوته شيء ذكي، وقد ينبّه على شيء بريء. هو مساعد وليس حَكَماً.</p></div></details>
+<h2 id="s4">الطبقة 3: التوقيع والثقة</h2>
+<table><tr><th>الحالة</th><th>معناها</th></tr>
+<tr><td>موقّعة من ناشر موثوق</td><td>تأكد التطبيق أن الملف لم يتغير منذ وقّعه الناشر الذي وثقت به.</td></tr>
+<tr><td>غير موقّعة</td><td>لا تعرف من صنعها. تظهر لك نافذة تأكيد في كل تشغيل.</td></tr></table>
+<p>من زر <kbd>الناشرون الموثوقون</kbd> تدير من تثق بهم.</p>
+<h2 id="s5">الطبقة 4: سجل التدقيق</h2>
+<p>زر <kbd>سجل التدقيق</kbd> يعرض كل ما حدث: تثبيت، إزالة، منح صلاحيات، بدء ونهاية تدفق. إن شككت في شيء راجعه.</p>
+<h2 id="s6">قبل أن تثبّت أي أداة: قائمة من 5 خطوات</h2>
+<ol class="steps"><li><div>اسأل نفسك: من صنعها؟ هل أعرفه أو هل هي من المتجر المعتمد؟</div></li><li><div>اضغط <kbd>تفاصيل</kbd> واقرأ الصلاحيات: هل تناسب هدف الأداة؟ (أداة «مفكرة» لا تحتاج الشبكة!)</div></li><li><div>اقرأ التحذيرات الحمراء/الصفراء إن وُجدت.</div></li><li><div>اقرأ الأوامر في نافذة التأكيد.</div></li><li><div>إن لم تفهم شيئاً: لا تثبّتها، أو اسأل من تثق به.</div></li></ol>
+<h2 id="s7">حدود الحماية — بصدق</h2>
+<ul><li><b>لا يوجد عزل حقيقي</b> (sandbox): الأوامر تعمل بصلاحياتك أنت كمستخدم. الفحص يقلل الخطر ولا يلغيه.</li>
+<li>الأدوات المحلية (للتجربة) تعمل بصلاحياتك الكاملة داخل الطرفية.</li>
+<li>التطبيق مفتوح المصدر؛ من يعدّل نسخة منه يستطيع تعطيل حمايتها في نسخته هو.</li></ul>
+<aside class="note tip"><b>💡 نصيحة</b><div>قاعدة ذهبية: لا تشغّل أمراً لا تفهمه، حتى لو جاء من «موقع يبدو رسمياً».</div></aside>
+
+<div class="pn"><a href="workflows.html">→ 6 · سير العمل</a><a href="pairing.html">8 · قفل الكمبيوتر بالهاتف ←</a></div>
+</main>
+<script src="search.js" defer></script>
+<footer>© 2026 Terminal AR · تواصل: <a href="mailto:bilalalmomani90@gmail.com">bilalalmomani90@gmail.com</a> · <a href="../privacy.html">الخصوصية</a></footer>
+</body></html>
