@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://belalmomani.github.io/GitHubPages/momani-smart-transfer/sitemap.xml
