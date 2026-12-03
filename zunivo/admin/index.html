@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin</title>
+<link rel="stylesheet" href="../assets/style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="config.js"></script></head>
+<body><div class="doc"><h1>Zunivo admin</h1><p id="msg" class="note"></p>
+<div id="login"><label>Email<input id="em" type="email" autocomplete="username"></label><label>Password<input id="pw" type="password" autocomplete="current-password"></label><button class="btn main" id="go">Sign in</button></div>
+<div id="data" hidden><button class="btn" id="out">Sign out</button><h2>Copyright reports</h2><table id="t"></table></div></div>
+<script>
+var C=window.ZUNIVO_SUPABASE||{},msg=document.getElementById('msg');
+function $(i){return document.getElementById(i)}
+if(!C.url||!C.anonKey){msg.textContent='Not configured: fill admin/config.js with your Supabase URL and anon key.';$('login').hidden=true}
+else{msg.hidden=true;var sb=supabase.createClient(C.url,C.anonKey);
+async function load(){var r=await sb.from('copyright_reports').select('*').order('created_at',{ascending:false}).limit(200);
+ if(r.error){msg.hidden=false;msg.textContent='Access denied or error: '+r.error.message;return}
+ $('login').hidden=true;$('data').hidden=false;msg.hidden=true;var t=$('t');t.innerHTML='<tr><th>Date</th><th>Work</th><th>Reason</th></tr>';
+ r.data.forEach(function(x){var tr=t.insertRow();[x.created_at,x.work_id,x.reason].forEach(function(v){tr.insertCell().textContent=v==null?'':String(v)})})}
+$('go').onclick=async function(){var r=await sb.auth.signInWithPassword({email:$('em').value,password:$('pw').value});
+ if(r.error){msg.hidden=false;msg.textContent='Sign-in failed.';return}load()};
+$('out').onclick=async function(){await sb.auth.signOut();location.reload()};
+sb.auth.getSession().then(function(s){if(s.data.session)load()})}
+</script></body></html>
