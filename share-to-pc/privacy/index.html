@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Share to PC</title>
+<meta name="description" content="Privacy policy for the Share to PC Android app, Windows program and website: what data is handled, advertising, permissions and your choices.">
+<link rel="canonical" href="https://belalmomani.github.io/GitHubPages/share-to-pc/privacy/">
+<link rel="alternate" hreflang="en" href="https://belalmomani.github.io/GitHubPages/share-to-pc/privacy/">
+<link rel="alternate" hreflang="ar" href="https://belalmomani.github.io/GitHubPages/share-to-pc/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://belalmomani.github.io/GitHubPages/share-to-pc/privacy/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0E2430">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Share to PC">
+<meta property="og:title" content="Privacy Policy — Share to PC">
+<meta property="og:description" content="Privacy policy for the Share to PC Android app, Windows program and website: what data is handled, advertising, permissions and your choices.">
+<meta property="og:url" content="https://belalmomani.github.io/GitHubPages/share-to-pc/privacy/">
+<meta property="og:image" content="https://belalmomani.github.io/GitHubPages/share-to-pc/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share to PC app icon: phone sending text to a laptop over Wi-Fi">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy — Share to PC">
+<meta name="twitter:description" content="Privacy policy for the Share to PC Android app, Windows program and website: what data is handled, advertising, permissions and your choices.">
+<meta name="twitter:image" content="https://belalmomani.github.io/GitHubPages/share-to-pc/assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://belalmomani.github.io/GitHubPages/share-to-pc/"}, {"@type": "ListItem", "position": 2, "name": "Privacy", "item": "https://belalmomani.github.io/GitHubPages/share-to-pc/privacy/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../"><img src="../assets/icon-64.png" width="36" height="36" alt="" loading="eager"><span>Share to PC</span></a>
+<nav class="main" aria-label="Main">
+<a href="../#how">How it works</a>
+<a href="../#features">Features</a>
+<a href="../download/">Download</a>
+<a href="../faq/">FAQ</a>
+<a href="../privacy/" aria-current="page">Privacy</a>
+<a class="lang" href="../ar/privacy/" hreflang="ar" lang="ar">العربية</a>
+</nav></div></header>
+<main id="main">
+<div class="page-head"><div class="wrap">
+<div class="crumbs"><a href="../">Home</a> › Privacy</div>
+<h1>Privacy Policy</h1><p>Last updated: December 10, 2026</p></div></div>
+
+<section><div class="wrap prose">
+<h2>1. What the app does</h2>
+<p>Share to PC sends text that you choose to share from your Android phone to your own Windows PC over your local Wi-Fi network, where the companion program pastes it into the active window. There are no accounts, no cloud servers and no developer-operated servers.</p>
+<h2>2. Data the app handles</h2>
+<ul>
+<li><strong>Shared text:</strong> only the text you explicitly share through Android’s Share menu to “Share to PC”. It is sent directly to your paired PC over an encrypted (TLS) connection on your local network. It is not sent to the developer or to any other third party, and the app does not keep a copy.</li>
+<li><strong>Pairing data:</strong> your PC’s local IP addresses, name, certificate fingerprint and a secret pairing token are stored on your phone in the app’s private storage so you do not need to pair every time. Use “Unpair” in the app or uninstall the app to delete them.</li>
+<li><strong>Finding your PC:</strong> if your PC’s local IP address changes, the app may send a small broadcast message on your local Wi-Fi network containing the fingerprint of your paired PC’s certificate. Only the paired PC answers. Nothing leaves your local network.</li>
+<li><strong>Last operation message:</strong> a short status line (for example “Sent to PC” and the time) is stored locally for display.</li>
+<li><strong>Crash report:</strong> if the app crashes, the error text is saved locally on your phone and shown to you the next time you open the app. It is never sent automatically.</li>
+<li><strong>Camera:</strong> used only to scan the pairing QR code shown by the PC program. Images are not saved or transmitted.</li>
+</ul>
+<h2>3. Windows companion program</h2>
+<p>The Windows program stores its settings, a self-signed certificate and the pairing token in <code>%AppData%\ShareToPC</code> on your PC. When text arrives it is placed on the Windows clipboard, pasted into the active window and the previous clipboard text is restored. By default the program also keeps up to 10 recently received texts in memory only (never written to disk) so you can copy them again; they are erased when you exit the program or choose “Clear all”, and this can be turned off from the tray menu. Nothing is sent over the internet.</p>
+<h2>4. Advertising (Start.io)</h2>
+<p>The Google Play version of the app shows one small banner ad on the app’s home screen, provided by <strong>Start.io</strong>. No ads are shown while sharing. The Start.io SDK may collect and use device and app information such as the Android advertising ID, IP address, approximate location derived from the IP address, device and app details, and ad interaction data to deliver and measure ads, and may share it with its advertising partners. See the <a href="https://www.start.io/policy/privacy-policy/" rel="noopener">Start.io Privacy Policy</a> for details and to exercise your rights (opt-out, access, deletion). You can also reset or delete your advertising ID, or opt out of ads personalization, in Android Settings → Privacy → Ads.</p>
+<h2>5. Permissions</h2>
+<ul>
+<li><code>INTERNET</code> — to connect to your PC on the local network and to load the banner ad.</li>
+<li><code>CAMERA</code> — optional, only for scanning the pairing QR code (you can paste the pairing code instead).</li>
+<li>Advertising ID — used by the ad SDK for ads.</li>
+</ul>
+<h2>6. This website</h2>
+<p>This website is static. It does not use cookies, analytics or tracking scripts. It is hosted on GitHub Pages; GitHub may process technical request data (such as IP addresses) under its own privacy statement. The Windows program download is served by GitHub Releases.</p>
+<h2>7. Children</h2>
+<p>The app is not directed to children under 13 (or the minimum age in your country) and is not designed for them.</p>
+<h2>8. Security</h2>
+<p>The phone-to-PC connection uses TLS and the phone only talks to the PC whose certificate fingerprint it saved during pairing. Anyone who has the pairing QR code can pair with your PC, so keep it private; you can reset pairing from the Windows program.</p>
+<h2>9. Your choices and rights</h2>
+<p>You can unpair, uninstall the app, or delete the Windows program’s folder at any time. Because the developer does not collect your personal data, there is nothing stored on developer servers to delete; for data held by Start.io, contact Start.io using the link above.</p>
+<h2>10. Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new date.</p>
+<h2>11. Contact</h2>
+<p><a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><strong style="color:#fff">Share to PC</strong><br>Send text from your phone to your PC in one tap.<br>© 2026 Share to PC</div>
+<div><strong style="color:#fff">Pages</strong><br>
+<a href="../download/">Download</a> · <a href="../faq/">FAQ</a> · <a href="../privacy/">Privacy</a></div>
+<div><strong style="color:#fff">Contact</strong><br><a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></div>
+</div></footer>
+<script src="../assets/config.js" defer></script>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
