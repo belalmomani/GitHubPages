@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://belalmomani.github.io/GitHubPages/nexus-pdf/sitemap.xml
